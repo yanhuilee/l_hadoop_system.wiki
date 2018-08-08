@@ -24,14 +24,16 @@ show describe explain
 - ARRAY(一组有序数组，类型必须一致) - MAP(无序键值对，键值内部字段类型必须相同，而且要求key的类型为基本数据类型)
 - STRUCT(一组字段，类型任意)
 
-##### 外部表
-被external修饰的为外部表（external table）；
+##### 外部表 （external table）
+被external修饰的为外部表，只删除元数据，不删文件夹
 
 区别：
-- 内部表数据由Hive自身管理，外部表数据由HDFS管理；
-- 内部表数据存储的位置是hive.metastore.warehouse.dir（默认：/user/hive/warehouse），外部表数据的存储位置由自己制定；
-- 删除内部表会直接删除元数据（metadata）及存储数据；删除外部表仅仅会删除元数据，HDFS上的文件并不会被删除；
+- 内部表数据由Hive自身管理，外部表数据由HDFS管理
+- 内部表数据存储的位置是hive.metastore.warehouse.dir（默认：/user/hive/warehouse），外部表数据的存储位置由自己制定
+- 删除内部表会直接删除元数据（metadata）及存储数据；删除外部表仅仅会删除元数据，HDFS上的文件并不会被删除
 - 对内部表的修改会将修改直接同步给元数据，而对外部表的表结构和分区进行修改，则需要修复（MSCK REPAIR TABLE table_name;）
+
+一个管理表，多个外部表
 
 ##### 分区表：提高查询效率
 

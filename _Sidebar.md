@@ -5,20 +5,22 @@
 
 ##### hadoop
 - [关于hadoop](/yanhuilee/l_hadoop_system/wiki/关于hadoop "关于hadoop")
-- [NameNode](/yanhuilee/l_hadoop_system/wiki/NameNode "NameNode")
-- [mr](/yanhuilee/l_hadoop_system/wiki/mr "mr")
-- [hdfs](/yanhuilee/l_hadoop_system/wiki/hdfs "hdfs")
-- [yarn](/yanhuilee/l_hadoop_system/wiki/yarn "yarn")
+- [HDFS](/yanhuilee/l_hadoop_system/wiki/HDFS "HDFS")
+- [MR](/yanhuilee/l_hadoop_system/wiki/MR "MR")
+- [Yarn](/yanhuilee/l_hadoop_system/wiki/Yarn "Yarn")
+- [API](/yanhuilee/l_hadoop_system/wiki/API "API")
+- [shuffle](/yanhuilee/l_hadoop_system/wiki/shuffle "shuffle")
+- [hbase](/yanhuilee/l_hadoop_system/wiki/hbase "hbase")
 
 ##### 协作框架
 - [hive学习笔记](/yanhuilee/l_hadoop_system/wiki/hive学习笔记 "hive学习笔记")
 - [安装和配置](/yanhuilee/l_hadoop_system/wiki/安装和配置 "安装和配置")
-- [hbase](/yanhuilee/l_hadoop_system/wiki/hbase "hbase")
+- [sqoop笔记](/yanhuilee/l_hadoop_system/wiki/sqoop笔记 "sqoop笔记")
 
 ##### 环境准备
 - [环境准备](/yanhuilee/l_hadoop_system/wiki/环境准备 "环境准备")
-- [环境搭建](/yanhuilee/l_hadoop_system/wiki/环境搭建 "环境搭建")
-- [配置信息](/yanhuilee/l_hadoop_system/wiki/配置信息 "配置信息")
+- [环境变量配置](/yanhuilee/l_hadoop_system/wiki/环境变量配置 "环境变量配置")
+- [配置文件](/yanhuilee/l_hadoop_system/wiki/配置文件 "配置文件")
 - [环境搭建（其他）](/yanhuilee/l_hadoop_system/wiki/环境搭建（其他） "环境搭建（其他）")
 - [hive-site.xml](/yanhuilee/l_hadoop_system/wiki/hive-site.xml "hive-site.xml")
 - [zoo.cfg](/yanhuilee/l_hadoop_system/wiki/zoo.cfg "zoo.cfg")
@@ -26,6 +28,10 @@
 
 ##### cdh
 - [CM安装_vmware](/yanhuilee/l_hadoop_system/wiki/CM安装_vmware "CM安装_vmware")
+- [配置](/yanhuilee/l_hadoop_system/wiki/配置 "配置")
+
+##### spark
+- [spark学习笔记](/yanhuilee/l_hadoop_system/wiki/spark学习笔记 "spark学习笔记")
 
 
 ﹊﹊﹊﹊﹊﹊﹊﹊﹊﹊  
