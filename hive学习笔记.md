@@ -1,16 +1,22 @@
+> 基于 Hadoop 的数据仓库工具，将结构化的数据文件映射为数据库表
+
 > 维护人员：**Lee**  
 > 创建时间：2018-06-15
-基于 Hadoop 的数据仓库工具，将结构化的数据文件映射为数据库表
 
 #### 组件
 - 用户接口：Shell客户端、JDBC、ODBC、web接口
-- 元数据库：定义在Hive中的表结构信息
+- 元数据库：定义在Hive中的表结构信息，mysql
 - 解析器：将hql语句转换为mr代码
 - 由hdfs组成的数据存储容器
+
 ```
 # 联合类型
 UNIONTYPE<int, double, array<string>, struct<a:int,b:string>>
 ```
+<img src="/yanhuilee/l_hadoop_system/wiki/images/002/1-Hive架构.jpg" />
+
+#### 工作原理
+<img src="/yanhuilee/l_hadoop_system/wiki/images/002/1-Hive工作原理.jpg" />
 
 #### 服务
 cli、thrift服务、metastore服务
@@ -20,8 +26,10 @@ cli、thrift服务、metastore服务
 show describe explain
 ```
 
-#### 复杂类型
-- ARRAY(一组有序数组，类型必须一致) - MAP(无序键值对，键值内部字段类型必须相同，而且要求key的类型为基本数据类型)
+#### 数据类型
+- int, varchar, date, decimal
+- array<data_type>
+- MAP<primitive_type, data_type>
 - STRUCT(一组字段，类型任意)
 
 ##### 外部表 （external table）
@@ -37,23 +45,19 @@ show describe explain
 
 ##### 分区表：提高查询效率
 
-```
-// 创建一个分区表，分区的单位时dt和国家名
-hive> create table logs(ts bigint,line string)
+```shell
+# 创建一个分区表，分区的单位时dt和国家名
+hive> create table logs(ts bigint, line string)
     > partitioned by (dt String,country string);
-// 接下来我们创建要给分区
+# 接下来我们创建要给分区
 hive> load data local inpath '/file1' into table logs
     > partition (dt='2001-01-01',country='GB')
 ```
 
 #### 内置函数：
-
-分析函数和窗口函数
-
 ```
 select * over (partition by dept_no order by sal) as max_a from emp;
 ```
-
 ```
 round(double a)	// 返回BIGINT最近的double值
 floor(double a)	// 返回最大BIGINT值等于或小于double
@@ -63,10 +67,11 @@ concat(string A, string B,...)
 substr(string A, int start)
 
 trim(string A)
+size()
 
 to_date("1970-01-01 00:00:00") = "1970-01-01"
+get_json_object()
 ```
 
-#### HiveQL
-
 #### 数据导入导出
+`load data ... into ...`

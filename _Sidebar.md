@@ -10,7 +10,8 @@
 - [Yarn](/yanhuilee/l_hadoop_system/wiki/Yarn "Yarn")
 - [API](/yanhuilee/l_hadoop_system/wiki/API "API")
 - [shuffle](/yanhuilee/l_hadoop_system/wiki/shuffle "shuffle")
-- [hbase](/yanhuilee/l_hadoop_system/wiki/hbase "hbase")
+- [HA](/yanhuilee/l_hadoop_system/wiki/HA "HA")
+- [Hbase](/yanhuilee/l_hadoop_system/wiki/Hbase "Hbase")
 
 ##### 协作框架
 - [hive学习笔记](/yanhuilee/l_hadoop_system/wiki/hive学习笔记 "hive学习笔记")
@@ -29,9 +30,13 @@
 ##### cdh
 - [CM安装_vmware](/yanhuilee/l_hadoop_system/wiki/CM安装_vmware "CM安装_vmware")
 - [配置](/yanhuilee/l_hadoop_system/wiki/配置 "配置")
+- [CM5](/yanhuilee/l_hadoop_system/wiki/CM5 "CM5")
 
 ##### spark
 - [spark学习笔记](/yanhuilee/l_hadoop_system/wiki/spark学习笔记 "spark学习笔记")
+
+##### Kafka
+- [w](/yanhuilee/l_hadoop_system/wiki/w "w")
 
 
 ﹊﹊﹊﹊﹊﹊﹊﹊﹊﹊  

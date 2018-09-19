@@ -1,0 +1,2 @@
+edits journalnode
+active standby
