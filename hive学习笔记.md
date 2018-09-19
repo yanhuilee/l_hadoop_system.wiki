@@ -13,10 +13,10 @@
 # 联合类型
 UNIONTYPE<int, double, array<string>, struct<a:int,b:string>>
 ```
-<img src="/yanhuilee/l_hadoop_system/wiki/images/002/1-Hive架构.jpg" />
+<img src="/yanhuilee/l_hadoop_system/wiki/images/002/1-Hivejaigou.jpg" alt="1-Hive架构" />
 
 #### 工作原理
-<img src="/yanhuilee/l_hadoop_system/wiki/images/002/1-Hive工作原理.jpg" />
+<img src="/yanhuilee/l_hadoop_system/wiki/images/002/1-Hivegongzuoyuanli.jpg" alt="1-Hive工作原理" />
 
 #### 服务
 cli、thrift服务、metastore服务
